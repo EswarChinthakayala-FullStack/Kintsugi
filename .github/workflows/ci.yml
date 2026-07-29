@@ -84,4 +84,5 @@ jobs:
       - name: Build Debug APK
         run: |
           cd frontend
+          chmod +x gradlew
           ./gradlew assembleDebug

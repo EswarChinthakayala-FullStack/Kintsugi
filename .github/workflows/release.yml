@@ -48,6 +48,7 @@ jobs:
       - name: Assemble Android Debug APK
         run: |
           cd frontend
+          chmod +x gradlew
           ./gradlew assembleDebug
 
       # Create GitHub Release
